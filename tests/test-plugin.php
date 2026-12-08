@@ -157,7 +157,7 @@ class Test_Plugin extends WP_UnitTestCase {
 	}
 
 	/**
-	 * A forged expired cookie is not logged.
+	 * An expired cookie with a bad HMAC is not logged.
 	 */
 	public function test_forged_expired_cookie_is_not_logged() {
 		$user   = get_userdata( self::factory()->user->create() );

@@ -195,9 +195,8 @@ class Audit_Logger {
 	/**
 	 * Check an expired auth cookie was really issued by this site.
 	 *
-	 * WordPress checks expiry before the signature, so the auth_cookie_expired
-	 * hook also fires for forged cookies. This repeats core's HMAC check from
-	 * wp_validate_auth_cookie() so only real sessions are logged.
+	 * Only an expired cookie whose HMAC matches, by the same check as core's
+	 * wp_validate_auth_cookie(), is logged as a session.
 	 *
 	 * @param \WP_User $user            User named in the cookie.
 	 * @param array    $cookie_elements Parsed auth cookie.
@@ -277,9 +276,8 @@ class Audit_Logger {
 		/**
 		 * Filter the $_SERVER keys trusted to hold the client IP, in order of preference.
 		 *
-		 * Only REMOTE_ADDR is trusted by default. Headers such as X-Forwarded-For are
-		 * set by the client and can be forged unless a proxy you control overwrites
-		 * them, so add them here only when the site sits behind such a proxy, e.g.
+		 * Only REMOTE_ADDR is used by default. Add headers such as X-Forwarded-For
+		 * only when the site sits behind a proxy you control that sets them, e.g.
 		 * array( 'HTTP_CF_CONNECTING_IP', 'REMOTE_ADDR' ) behind Cloudflare.
 		 *
 		 * @since 1.2.0
