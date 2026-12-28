@@ -9,9 +9,9 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-30T20:59:35+00:00\n"
+"POT-Creation-Date: 2026-12-28T15:18:37+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.10.0\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: fullworks-active-users-monitor\n"
 
 #. Plugin Name of the plugin
@@ -215,6 +215,7 @@ msgstr ""
 
 #. translators: %s: date
 #: includes/class-audit-admin.php:174
+#, php-format
 msgid "Since %s"
 msgstr ""
 
@@ -249,6 +250,7 @@ msgstr ""
 
 #. translators: 1: start date, 2: end date
 #: includes/class-audit-admin.php:248
+#, php-format
 msgid "%1$s to %2$s"
 msgstr ""
 
@@ -386,6 +388,7 @@ msgstr ""
 #. translators: %s: Human-readable time difference, e.g. "5 mins".
 #: includes/class-audit-admin.php:410
 #: includes/class-audit-table.php:184
+#, php-format
 msgid "%s ago"
 msgstr ""
 
@@ -459,6 +462,7 @@ msgstr ""
 
 #. translators: %d: number of seconds
 #: includes/class-audit-admin.php:449
+#, php-format
 msgid "%d second"
 msgid_plural "%d seconds"
 msgstr[0] ""
@@ -466,6 +470,7 @@ msgstr[1] ""
 
 #. translators: %d: number of minutes
 #: includes/class-audit-admin.php:453
+#, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
 msgstr[0] ""
@@ -473,11 +478,13 @@ msgstr[1] ""
 
 #. translators: 1: number of hours, 2: number of minutes
 #: includes/class-audit-admin.php:459
+#, php-format
 msgid "%1$d hours %2$d minutes"
 msgstr ""
 
 #. translators: %d: number of hours
 #: includes/class-audit-admin.php:462
+#, php-format
 msgid "%d hour"
 msgid_plural "%d hours"
 msgstr[0] ""
@@ -541,21 +548,25 @@ msgstr ""
 
 #. translators: %d: Duration in seconds
 #: includes/class-audit-table.php:250
+#, php-format
 msgid "%ds"
 msgstr ""
 
 #. translators: %d: Duration in minutes
 #: includes/class-audit-table.php:253
+#, php-format
 msgid "%dm"
 msgstr ""
 
 #. translators: 1: Hours, 2: Minutes
 #: includes/class-audit-table.php:259
+#, php-format
 msgid "%1$dh %2$dm"
 msgstr ""
 
 #. translators: %d: Duration in hours
 #: includes/class-audit-table.php:262
+#, php-format
 msgid "%dh"
 msgstr ""
 
@@ -593,6 +604,7 @@ msgstr ""
 
 #. translators: %d: Number of deleted entries
 #: includes/class-audit-table.php:481
+#, php-format
 msgid "Deleted %d audit entry."
 msgid_plural "Deleted %d audit entries."
 msgstr[0] ""
@@ -845,6 +857,7 @@ msgstr ""
 
 #. translators: 1: number of entries, 2: oldest entry date, 3: newest entry date
 #: includes/class-settings.php:371
+#, php-format
 msgid "Audit trail is active with %1$d entries from %2$s to %3$s."
 msgstr ""
 
@@ -875,6 +888,7 @@ msgstr ""
 
 #. translators: %d: Number of minutes
 #: includes/class-user-tracker.php:295
+#, php-format
 msgid "%d minute ago"
 msgid_plural "%d minutes ago"
 msgstr[0] ""
@@ -882,6 +896,7 @@ msgstr[1] ""
 
 #. translators: %d: Number of hours
 #: includes/class-user-tracker.php:299
+#, php-format
 msgid "%d hour ago"
 msgid_plural "%d hours ago"
 msgstr[0] ""
@@ -889,6 +904,7 @@ msgstr[1] ""
 
 #. translators: %d: Number of days
 #: includes/class-user-tracker.php:303
+#, php-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
 msgstr[0] ""
@@ -904,6 +920,7 @@ msgstr ""
 
 #. translators: %s: Number of online users.
 #: includes/class-users-list.php:317
+#, php-format
 msgid "%s user online"
 msgid_plural "%s users online"
 msgstr[0] ""
@@ -911,5 +928,6 @@ msgstr[1] ""
 
 #. translators: 1: Number of users, 2: Role name.
 #: includes/class-users-list.php:324
+#, php-format
 msgid "%1$s %2$s"
 msgstr ""

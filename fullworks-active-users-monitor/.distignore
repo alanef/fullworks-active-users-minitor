@@ -25,10 +25,11 @@ Thumbs.db
 .idea
 .vscode
 .gitattributes
+.wp-env.json
+.wp-env.override.json
 *.md
 .phpcs.xml.dist
 bin
-.wp-env.json
 vendor
 *.sql
 *.zip
