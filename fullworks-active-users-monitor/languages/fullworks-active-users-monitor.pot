@@ -2,14 +2,14 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Fullworks Active Users Monitor 1.2.0\n"
+"Project-Id-Version: Fullworks Active Users Monitor 1.2.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fullworks-active-users-monitor\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-28T15:18:37+00:00\n"
+"POT-Creation-Date: 2026-12-28T15:20:50+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: fullworks-active-users-monitor\n"
@@ -281,7 +281,7 @@ msgstr ""
 #: includes/class-audit-admin.php:278
 #: includes/class-audit-admin.php:385
 #: includes/class-audit-exporter.php:110
-#: includes/class-audit-exporter.php:238
+#: includes/class-audit-exporter.php:244
 msgid "Event Type"
 msgstr ""
 
@@ -353,25 +353,25 @@ msgid "User"
 msgstr ""
 
 #: includes/class-audit-admin.php:389
-#: includes/class-audit-exporter.php:374
+#: includes/class-audit-exporter.php:380
 #: includes/class-audit-table.php:144
 msgid "Login"
 msgstr ""
 
 #: includes/class-audit-admin.php:390
-#: includes/class-audit-exporter.php:375
+#: includes/class-audit-exporter.php:381
 #: includes/class-audit-table.php:148
 msgid "Logout"
 msgstr ""
 
 #: includes/class-audit-admin.php:391
-#: includes/class-audit-exporter.php:376
+#: includes/class-audit-exporter.php:382
 #: includes/class-audit-table.php:152
 msgid "Failed Login"
 msgstr ""
 
 #: includes/class-audit-admin.php:392
-#: includes/class-audit-exporter.php:377
+#: includes/class-audit-exporter.php:383
 #: includes/class-audit-table.php:156
 #: includes/class-audit-table.php:387
 msgid "Session Expired"
@@ -379,7 +379,7 @@ msgstr ""
 
 #: includes/class-audit-admin.php:400
 #: includes/class-audit-exporter.php:111
-#: includes/class-audit-exporter.php:239
+#: includes/class-audit-exporter.php:245
 #: includes/class-audit-table.php:49
 #: includes/class-privacy.php:125
 msgid "Date & Time"
@@ -394,7 +394,7 @@ msgstr ""
 
 #: includes/class-audit-admin.php:416
 #: includes/class-audit-exporter.php:112
-#: includes/class-audit-exporter.php:240
+#: includes/class-audit-exporter.php:246
 #: includes/class-audit-table.php:50
 #: includes/class-privacy.php:133
 msgid "IP Address"
@@ -402,7 +402,7 @@ msgstr ""
 
 #: includes/class-audit-admin.php:420
 #: includes/class-audit-exporter.php:113
-#: includes/class-audit-exporter.php:241
+#: includes/class-audit-exporter.php:247
 #: includes/class-audit-table.php:53
 #: includes/class-privacy.php:137
 msgid "User Agent"
@@ -410,48 +410,48 @@ msgstr ""
 
 #: includes/class-audit-admin.php:424
 #: includes/class-audit-exporter.php:114
-#: includes/class-audit-exporter.php:242
+#: includes/class-audit-exporter.php:248
 msgid "Login Method"
 msgstr ""
 
 #: includes/class-audit-admin.php:428
-#: includes/class-audit-exporter.php:391
+#: includes/class-audit-exporter.php:397
 #: includes/class-audit-table.php:218
 msgid "Standard"
 msgstr ""
 
 #: includes/class-audit-admin.php:429
-#: includes/class-audit-exporter.php:392
+#: includes/class-audit-exporter.php:398
 #: includes/class-audit-table.php:219
 msgid "Social"
 msgstr ""
 
 #: includes/class-audit-admin.php:430
-#: includes/class-audit-exporter.php:393
+#: includes/class-audit-exporter.php:399
 #: includes/class-audit-table.php:220
 msgid "Two Factor"
 msgstr ""
 
 #: includes/class-audit-admin.php:431
-#: includes/class-audit-exporter.php:394
+#: includes/class-audit-exporter.php:400
 #: includes/class-audit-table.php:221
 msgid "XML-RPC"
 msgstr ""
 
 #: includes/class-audit-admin.php:432
-#: includes/class-audit-exporter.php:395
+#: includes/class-audit-exporter.php:401
 #: includes/class-audit-table.php:222
 msgid "REST API"
 msgstr ""
 
 #: includes/class-audit-admin.php:433
-#: includes/class-audit-exporter.php:396
+#: includes/class-audit-exporter.php:402
 #: includes/class-audit-table.php:223
 msgid "WP-CLI"
 msgstr ""
 
 #: includes/class-audit-admin.php:434
-#: includes/class-audit-exporter.php:397
+#: includes/class-audit-exporter.php:403
 #: includes/class-audit-table.php:224
 msgid "Migrated"
 msgstr ""
@@ -500,28 +500,28 @@ msgid "You do not have permission to export audit logs."
 msgstr ""
 
 #: includes/class-audit-exporter.php:106
-#: includes/class-audit-exporter.php:234
+#: includes/class-audit-exporter.php:240
 msgid "ID"
 msgstr ""
 
 #: includes/class-audit-exporter.php:107
-#: includes/class-audit-exporter.php:235
+#: includes/class-audit-exporter.php:241
 msgid "User ID"
 msgstr ""
 
 #: includes/class-audit-exporter.php:108
-#: includes/class-audit-exporter.php:236
+#: includes/class-audit-exporter.php:242
 #: includes/class-privacy.php:129
 msgid "Username"
 msgstr ""
 
 #: includes/class-audit-exporter.php:109
-#: includes/class-audit-exporter.php:237
+#: includes/class-audit-exporter.php:243
 msgid "Display Name"
 msgstr ""
 
 #: includes/class-audit-exporter.php:115
-#: includes/class-audit-exporter.php:243
+#: includes/class-audit-exporter.php:249
 msgid "Session Duration (seconds)"
 msgstr ""
 
