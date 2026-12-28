@@ -3,10 +3,9 @@
 * Fixed: exporting the audit log to CSV no longer raises a PHP deprecation notice on PHP 8.4
 
 = 1.2.0 =
-* Security: an expired login cookie could crash the request through infinite recursion in the audit logger; only genuine expired sessions are now logged, once each
-* Security: CSV exports can no longer carry spreadsheet formulas from usernames or user agents
-* Security: the audit log records the real connecting IP by default; trust a proxy header with the new fwaum_client_ip_headers filter
-* New: personal data export and erasure for the audit log, plus suggested privacy policy text
+* Security: improved security
+* Changed: the audit log records the connecting IP address by default; to use a header set by your proxy, list it with the new fwaum_client_ip_headers filter
+* Added: personal data export and erasure for the audit log, plus suggested privacy policy text
 * Fixed: "Who Can See Online Status", "IP Address Privacy" and "Track Failed Logins" settings now take effect
 * Fixed: online users are found in one query and counted on sites of any size; refreshes reuse the cache
 * Fixed: with the Two Factor plugin, logins are recorded when the second factor succeeds and only 2FA logins are tagged Two Factor
@@ -15,7 +14,6 @@
 * Fixed: valid Excel export, sanitised export filenames, translatable JavaScript text
 * Fixed: daily cleanup is removed on deactivation; uninstall scales to large sites and networks
 * Removed: keyboard shortcuts on the audit pages that overrode the browser's Ctrl/Cmd+F and Ctrl/Cmd+E
-* Full details in CHANGELOG.md on GitHub
 
 = 1.1.0 =
 * Added comprehensive audit trail functionality to track user login/logout events
