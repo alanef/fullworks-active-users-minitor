@@ -114,7 +114,10 @@ class Audit_Exporter {
 				__( 'Login Method', 'fullworks-active-users-monitor' ),
 				__( 'Session Duration (seconds)', 'fullworks-active-users-monitor' ),
 				__( 'Additional Data', 'fullworks-active-users-monitor' ),
-			)
+			),
+			',',
+			'"',
+			'\\'
 		);
 
 		// Write data rows.
@@ -133,7 +136,10 @@ class Audit_Exporter {
 					$this->get_login_method_label( $entry->login_method ),
 					$entry->session_duration,
 					$this->csv_safe( $entry->additional_data ),
-				)
+				),
+				',',
+				'"',
+				'\\'
 			);
 		}
 

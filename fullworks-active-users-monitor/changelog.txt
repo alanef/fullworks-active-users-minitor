@@ -1,3 +1,7 @@
+= Unreleased =
+* Changed: tested up to WordPress 7.2
+* Fixed: exporting the audit log to CSV no longer raises a PHP deprecation notice on PHP 8.4
+
 = 1.2.0 =
 * Security: an expired login cookie could crash the request through infinite recursion in the audit logger; only genuine expired sessions are now logged, once each
 * Security: CSV exports can no longer carry spreadsheet formulas from usernames or user agents
